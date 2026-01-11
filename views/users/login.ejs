@@ -1,0 +1,32 @@
+<% layout("./listings/layouts/boilerplate.ejs") %>
+
+<div class="row justify-content-center mt-5">
+  <div class="col-md-6 col-lg-4">
+    <div class="card shadow p-4">
+      <h2 class="text-center mb-4">Login</h2>
+      <form action="/login" method="POST" novalidate>
+        <div class="mb-3">
+          <label for="username" class="form-label">Username</label>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            class="form-control"
+            required
+          />
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            class="form-control"
+            required
+          />
+        </div>
+        <button class="btn btn-success w-100">Login</button>
+      </form>
+    </div>
+  </div>
+</div>

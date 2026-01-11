@@ -1,0 +1,183 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: center !important;
+}
+
+img {
+  height: 400px;
+  width: 400px;
+}
+
+.container {
+  flex: 1;
+}
+
+.navbar {
+  height: 5rem;
+  background: linear-gradient(90deg, #ffffff, #f8f9fa);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  padding: 0.5rem 1rem;
+}
+
+.fa-compass {
+  color: #fe424d;
+  font-size: 2rem;
+  transition: transform 0.3s ease;
+}
+.fa-compass:hover {
+  transform: rotate(20deg) scale(1.1);
+}
+
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #fe424d !important;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #fe424d;
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+.nav-link.active {
+  color: #fe424d !important;
+  font-weight: 600;
+  border-bottom: 2px solid #fe424d;
+}
+
+.navbar-toggler {
+  border: none;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-toggler-icon {
+  filter: invert(40%);
+}
+
+.navbar-nav.ms-auto .nav-link {
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.4rem;
+}
+.navbar-nav.ms-auto .nav-link:hover {
+  background-color: #fe424d;
+  color: #fff !important;
+}
+
+footer {
+  background-color: #222;
+  color: #f8f9fa;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+}
+
+.f-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.f-info-socials {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.f-info-socials i {
+  font-size: 1.6rem;
+  color: #f8f9fa;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.f-info-socials i:hover {
+  color: #fe424d;
+  transform: scale(1.2);
+}
+
+.f-info > div:nth-child(2) {
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+}
+
+.f-info-links {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.f-info-links a {
+  color: #f8f9fa;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+.f-info-links a:hover {
+  color: #fe424d;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .f-info {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
+
+.card {
+  border-radius: 1rem;
+  background-color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+.card-img-top {
+  border-radius: 1rem !important;
+  width: 100%;
+  object-fit: cover !important;
+}
+.card-body {
+  padding: 1rem !important;
+}
+.card-text {
+  font-weight: 400 !important;
+}
+.title {
+  text-decoration: none !important;
+  color: #222222;
+}
+
+.card-img-overlay {
+  opacity: 0;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: #ebebeb;
+}
+
+.btn-success {
+  background-color: #fe424d !important;
+  border: none;
+}

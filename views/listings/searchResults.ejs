@@ -1,0 +1,30 @@
+<% layout("./listings/layouts/boilerplate.ejs") %>
+
+<style>
+  .search-header { margin: 1rem 0; }
+</style>
+
+<div class="search-header">
+  <h4>Search results for "<%= query %>"</h4>
+  <% if (results.length === 0) { %>
+    <p>No listings found. Try a different destination.</p>
+  <% } %>
+</div>
+
+<div class="row row-cols-lg-3 row-cols-md-3 row-cols-sm-1 mt-3">
+  <% results.forEach(listing => { %>
+    <a href="/listings/<%= listing._id %>" class="list-link">
+      <div class="card col cards mt-3">
+        <img style="height: 20rem;"
+             src="<%= listing.image.url %>"
+             class="card-img-top"
+             alt="<%= listing.title %>" />
+        <div class="card-body">
+          <p class="title"><b><%= listing.title %></b></p>
+          &#8377;<%= listing.price ? listing.price.toLocaleString("en-IN") : "Price not available" %>/night
+          <div><%= listing.location %><% if (listing.country) { %>, <%= listing.country %><% } %></div>
+        </div>
+      </div>
+    </a>
+  <% }) %>
+</div>
